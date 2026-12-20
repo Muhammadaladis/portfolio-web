@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Saya</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Dark Mode agar tombol tema berfungsi -->
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-white font-sans antialiased transition-colors duration-300"
+  >
+    <!-- NAVBAR START -->
+    <header
+      class="sticky top-0 z-50 w-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors duration-300"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <!-- Logo / Nama Brand -->
+          <div class="flex-shrink-0">
+            <a
+              href="#"
+              class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
+            >
+              Hi,<span class="text-indigo-600 dark:text-indigo-500">
+                Welcome</span
+              >
+            </a>
+          </div>
+
+          <!-- Menu Navigasi (Desktop) -->
+          <nav class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors text-sm font-medium"
+              >Beranda</a
+            >
+            <a
+              href="#about"
+              class="text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors text-sm font-medium"
+              >Tentang</a
+            >
+            <a
+              href="#projects"
+              class="text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors text-sm font-medium"
+              >Proyek</a
+            >
+            <a
+              href="#skills"
+              class="text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors text-sm font-medium"
+              >Keahlian</a
+            >
+          </nav>
+
+          <!-- Tombol Tema & CTA (Desktop) -->
+          <div class="hidden md:flex items-center space-x-4">
+            <button
+              type="button"
+              aria-label="Ubah Tema"
+              class="btn-tema p-2.5 rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-yellow-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors"
+            >
+              <!-- Ikon Bulan -->
+              <svg
+                class="w-5 h-5 block dark:hidden"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"
+                ></path>
+              </svg>
+              <!-- Ikon Matahari -->
+              <svg
+                class="w-5 h-5 hidden dark:block"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </button>
+
+            <a
+              href="#contact"
+              class="px-4 py-2 text-sm font-medium text-white bg-indigo-600 rounded-lg hover:bg-indigo-500 transition-all shadow-lg shadow-indigo-500/20"
+            >
+              Hubungi Saya
+            </a>
+          </div>
+
+          <!-- Tombol Hamburger & Tema (Mobile) -->
+          <div class="md:hidden flex items-center space-x-2">
+            <button
+              type="button"
+              aria-label="Ubah Tema"
+              class="btn-tema p-2.5 rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-yellow-300 transition-colors"
+            >
+              <!-- Ikon Bulan -->
+              <svg
+                class="w-5 h-5 block dark:hidden"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"
+                ></path>
+              </svg>
+              <!-- Ikon Matahari -->
+              <svg
+                class="w-5 h-5 hidden dark:block"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </button>
+
+            <button
+              id="mobile-menu-btn"
+              type="button"
+              class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white focus:outline-none"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Dropdown (Mobile) -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2"
+      >
+        <a
+          href="#home"
+          class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+          >Beranda</a
+        >
+        <a
+          href="#about"
+          class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+          >Tentang</a
+        >
+        <a
+          href="#projects"
+          class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+          >Proyek</a
+        >
+        <a
+          href="#skills"
+          class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+          >Keahlian</a
+        >
+        <a
+          href="#contact"
+          class="block mt-4 text-center px-4 py-2 text-base font-medium text-white bg-indigo-600 rounded-lg hover:bg-indigo-500"
+        >
+          Hubungi Saya
+        </a>
+      </div>
+    </header>
+    <!-- NAVBAR END -->
+
+    <!-- Contoh Konten Halaman untuk Tes Scroll -->
+    <!-- KONTEN UTAMA -->
+    <main>
+      <!-- BAGIAN BERANDA (Sudah menggantikan section #home lama) -->
+      <section
+        id="home"
+        class="min-h-screen flex items-center bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white transition-colors duration-300 px-4 sm:px-6 lg:px-8 py-16"
+      >
+        <div class="max-w-6xl mx-auto w-full">
+          <!-- BARIS ATAS: Teks Perkenalan (Kiri) & Foto Profil (Kanan) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <!-- Kolom Kiri -->
+            <div class="order-2 md:order-1 text-center md:text-left">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-sm font-medium mb-6"
+              >
+                <span
+                  class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"
+                ></span>
+                <span>24/7 Infrastructure & Network Monitoring</span>
+              </div>
+
+              <h1
+                class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight mb-4"
+              >
+                Halo, Saya
+                <p></p>
+                <span class="text-indigo-600 dark:text-indigo-400"
+                  >Muhammad Al Adis</span
+                >
+              </h1>
+
+              <h2
+                class="text-xl md:text-2xl font-semibold text-slate-700 dark:text-slate-200 mb-6"
+              >
+                IT Support DCO &amp; Support NOC
+              </h2>
+
+              <p
+                class="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed mb-8"
+              >
+                Berpengalaman menjaga keandalan infrastruktur fisik server di
+                lingkungan Data Center serta memantau stabilitas jaringan,
+                penanganan insiden, dan "troubleshooting" secara "real-time"
+                untuk memastikan "uptime" sistem tetap optimal.
+              </p>
+
+              <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                <a
+                  href="#projects"
+                  class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition-colors shadow-lg shadow-indigo-500/20"
+                >
+                  Lihat Proyek
+                </a>
+                <a
+                  href="#contact"
+                  class="px-6 py-3 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold transition-colors"
+                >
+                  Hubungi Saya
+                </a>
+              </div>
+            </div>
+
+            <!-- Kolom Kanan: Foto Profil -->
+            <div class="order-1 md:order-2 flex justify-center">
+              <div class="relative">
+                <div
+                  class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-indigo-600 to-emerald-500 opacity-75 blur-md"
+                ></div>
+                <img
+                  src="img/WhatsApp Image 2026-11-11 at 18.07.23.jpeg"
+                  alt="Foto Profil M.Al Adis"
+                  class="relative w-64 h-64 md:w-80 md:h-80 object-cover rounded-2xl border-4 border-white dark:border-slate-800 shadow-xl"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- BARIS BAWAH: Kartu DCO & NOC Bersebelahan -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-16">
+            <!-- Kartu DCO -->
+            <div
+              class="p-6 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-sm"
+            >
+              <div class="flex items-center gap-4 mb-3">
+                <div
+                  class="p-3 rounded-lg bg-indigo-600/10 text-indigo-600 dark:text-indigo-400"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="text-lg font-bold">Data Center Operations (DCO)</h3>
+              </div>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"
+              >
+                Instalasi "rack &amp; stack" server, manajemen kabel
+                terstruktur, pemeliharaan perangkat keras, serta pengecekan suhu
+                dan kelistrikan ruang server.
+              </p>
+            </div>
+
+            <!-- Kartu NOC -->
+            <div
+              class="p-6 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-sm"
+            >
+              <div class="flex items-center gap-4 mb-3">
+                <div
+                  class="p-3 rounded-lg bg-emerald-600/10 text-emerald-600 dark:text-emerald-400"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="text-lg font-bold">
+                  Network Operations Center (NOC)
+                </h3>
+              </div>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"
+              >
+                Pemantauan trafik jaringan 24/7, analisis "latency" &amp;
+                "packet loss", penanganan tiket insiden ("ticketing"), serta
+                eskalasi gangguan ke vendor/ISP.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- BAGIAN TENTANG -->
+    <section
+      id="about"
+      class="py-20 bg-white dark:bg-slate-950 text-slate-900 dark:text-white border-t border-slate-200 dark:border-slate-800 transition-colors duration-300 px-4 sm:px-6 lg:px-8"
+    >
+      <div class="max-w-6xl mx-auto">
+        <!-- Judul Section -->
+        <div class="text-center mb-16">
+          <span
+            class="text-sm font-semibold tracking-wider uppercase text-indigo-600 dark:text-indigo-400"
+          >
+            Profil Singkat
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Tentang Saya</h2>
+          <div class="w-16 h-1 bg-indigo-600 mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Grid Utama: Narasi (Kiri) & Kartu Statistik + Keunggulan (Kanan) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Kolom Kiri: Cerita & Alur Kerja (7 Kolom) -->
+          <div
+            class="lg:col-span-7 space-y-6 text-slate-600 dark:text-slate-300 leading-relaxed"
+          >
+            <p class="text-base md:text-lg">
+              Saya adalah seorang
+              <strong class="text-slate-900 dark:text-white"
+                >IT Support DCO &amp; Support NOC</strong
+              >
+              yang berfokus pada keandalan infrastruktur fisik server dan
+              stabilitas lalu lintas jaringan. Menggabungkan keahlian penanganan
+              perangkat keras di ruang server dengan pemantauan sistem secara
+              "real-time" membuat saya mampu mendeteksi serta menyelesaikan
+              gangguan secara menyeluruh dari lapisan fisik hingga jaringan.
+            </p>
+
+            <p class="text-base md:text-lg">
+              Terbiasa bekerja di lingkungan operasional
+              <strong class="text-slate-900 dark:text-white">24/7</strong>
+              dengan standar prosedur (SOP) dan target "Service Level Agreement"
+              (SLA) yang ketat, saya selalu mengutamakan ketelitian, dokumentasi
+              yang rapi, serta komunikasi cepat saat melakukan eskalasi insiden.
+            </p>
+
+            <!-- Fokus Tanggung Jawab Harian -->
+            <div class="pt-4">
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">
+                Fokus Operasional Sehari-hari:
+              </h3>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3">
+                  <svg
+                    class="w-6 h-6 text-indigo-600 dark:text-indigo-400 flex-shrink-0 mt-0.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    ></path>
+                  </svg>
+                  <span
+                    ><strong>Data Center Operations:</strong> Instalasi
+                    <em>rack &amp; stack</em> perangkat, penataan kabel (UTP
+                    &amp; Fiber Optic), pergantian komponen <em>hardware</em>,
+                    serta audit suhu dan daya (UPS/PDU).</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg
+                    class="w-6 h-6 text-indigo-600 dark:text-indigo-400 flex-shrink-0 mt-0.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M5 13l4 4L19 7"
+                    ></path>
+                  </svg>
+                  <span
+                    ><strong>Network Operations:</strong> Pemantauan trafik dan
+                    status perangkat 24/7, diagnosa gangguan konektivitas,
+                    manajemen tiket insiden, serta koordinasi dengan pihak ISP
+                    maupun <em>vendor</em>.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Statistik Singkat & Sertifikasi (5 Kolom) -->
+          <div class="lg:col-span-5 space-y-6">
+            <!-- Grid Angka Pencapaian -->
+            <div class="grid grid-cols-2 gap-4">
+              <div
+                class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"
+              >
+                <div
+                  class="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400"
+                >
+                  2+
+                </div>
+                <div
+                  class="text-sm font-medium text-slate-600 dark:text-slate-400 mt-1"
+                >
+                  Tahun Pengalaman
+                </div>
+              </div>
+
+              <div
+                class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"
+              >
+                <div
+                  class="text-3xl font-extrabold text-emerald-600 dark:text-emerald-400"
+                >
+                  99.9%
+                </div>
+                <div
+                  class="text-sm font-medium text-slate-600 dark:text-slate-400 mt-1"
+                >
+                  Target Uptime
+                </div>
+              </div>
+
+              <div
+                class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"
+              >
+                <div
+                  class="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400"
+                >
+                  24/7
+                </div>
+                <div
+                  class="text-sm font-medium text-slate-600 dark:text-slate-400 mt-1"
+                >
+                  Shift &amp; Monitoring
+                </div>
+              </div>
+
+              <div
+                class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"
+              >
+                <div
+                  class="text-3xl font-extrabold text-emerald-600 dark:text-emerald-400"
+                >
+                  SLA
+                </div>
+                <div
+                  class="text-sm font-medium text-slate-600 dark:text-slate-400 mt-1"
+                >
+                  Respon Cepat
+                </div>
+              </div>
+            </div>
+
+            <!-- Kotak Sertifikasi / Pelatihan -->
+            <div
+              class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800"
+            >
+              <h4
+                class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center gap-2"
+              >
+                <svg
+                  class="w-5 h-5 text-indigo-600 dark:text-indigo-400"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
+                  ></path>
+                </svg>
+                <span>Sertifikasi &amp; Pelatihan</span>
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1 text-xs font-medium rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300"
+                >
+                  MTCNA (MikroTik)
+                </span>
+                <span
+                  class="px-3 py-1 text-xs font-medium rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300"
+                >
+                  Network Fundamentals
+                </span>
+                <span
+                  class="px-3 py-1 text-xs font-medium rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300"
+                >
+                  Data Center Operations
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAGIAN PROYEK / STUDI KASUS TEKNIS -->
+    <section
+      id="projects"
+      class="py-20 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white border-t border-slate-200 dark:border-slate-800 transition-colors duration-300 px-4 sm:px-6 lg:px-8"
+    >
+      <div class="max-w-6xl mx-auto">
+        <!-- Judul Section -->
+        <div class="text-center mb-16">
+          <span
+            class="text-sm font-semibold tracking-wider uppercase text-indigo-600 dark:text-indigo-400"
+          >
+            Studi Kasus &amp; Implementasi
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold mt-2">
+            Proyek &amp; Penanganan Teknis
+          </h2>
+          <div class="w-16 h-1 bg-indigo-600 mx-auto mt-4 rounded-full"></div>
+          <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mt-4">
+            Beberapa pekerjaan infrastruktur Data Center dan pengelolaan sistem
+            monitoring jaringan yang pernah saya kerjakan.
+          </p>
+        </div>
+
+        <!-- Grid 3 Kartu Proyek -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Proyek 1: DCO -->
+          <div
+            class="flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-3 py-1 text-xs font-semibold rounded-full bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300"
+                >
+                  Data Center (DCO)
+                </span>
+                <svg
+                  class="w-6 h-6 text-indigo-600 dark:text-indigo-400"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">
+                Rack &amp; Stack serta Structured Cabling Server
+              </h3>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6"
+              >
+                Melakukan instalasi fisik server baru ke dalam rak 42U, penataan
+                jalur kabel UTP &amp; Fiber Optic sesuai standar warna,
+                pelabelan port, serta pengecekan jalur daya redundan (PDU A/B).
+              </p>
+            </div>
+            <div
+              class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700/70"
+            >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >Rack Server</span
+              >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >Fiber Optic</span
+              >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >Cable Management</span
+              >
+            </div>
+          </div>
+
+          <!-- Proyek 2: NOC -->
+          <div
+            class="flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-3 py-1 text-xs font-semibold rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300"
+                >
+                  Monitoring (NOC)
+                </span>
+                <svg
+                  class="w-6 h-6 text-emerald-600 dark:text-emerald-400"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">
+                Implementasi Dashboard Monitoring &amp; Alerting 24/7
+              </h3>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6"
+              >
+                Konfigurasi pemantauan kesehatan perangkat jaringan (Router,
+                Switch, Server) menggunakan SNMP serta integrasi notifikasi
+                otomatis ke Telegram/Email saat terjadi lonjakan trafik atau
+                link down.
+              </p>
+            </div>
+            <div
+              class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700/70"
+            >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >Zabbix / Grafana</span
+              >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >SNMP</span
+              >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >Alerting</span
+              >
+            </div>
+          </div>
+
+          <!-- Proyek 3: Troubleshooting & Maintenance -->
+          <div
+            class="flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-3 py-1 text-xs font-semibold rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300"
+                >
+                  Incident &amp; Maintenance
+                </span>
+                <svg
+                  class="w-6 h-6 text-amber-600 dark:text-amber-400"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                  ></path>
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">
+                Preventive Maintenance &amp; Penggantian Hardware
+              </h3>
+              <p
+                class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6"
+              >
+                Melakukan pengecekan rutin bulanan terhadap kondisi fisik
+                server, penggantian komponen rusak (RAM, PSU, Hard Disk RAID)
+                tanpa mengganggu operasional utama, serta penyusunan laporan
+                RCA.
+              </p>
+            </div>
+            <div
+              class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700/70"
+            >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >Hardware Replacement</span
+              >
+              <span
+                class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                >SOP &amp; RCA</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAGIAN KEAHLIAN (SKILLS) -->
+    <section
+      id="skills"
+      class="py-20 bg-white dark:bg-slate-950 text-slate-900 dark:text-white border-t border-slate-200 dark:border-slate-800 transition-colors duration-300 px-4 sm:px-6 lg:px-8"
+    >
+      <div class="max-w-6xl mx-auto">
+        <!-- Judul Section -->
+        <div class="text-center mb-16">
+          <span
+            class="text-sm font-semibold tracking-wider uppercase text-indigo-600 dark:text-indigo-400"
+          >
+            Kompetensi Teknis
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold mt-2">
+            Keahlian &amp; Tools
+          </h2>
+          <div class="w-16 h-1 bg-indigo-600 mx-auto mt-4 rounded-full"></div>
+          <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mt-4">
+            Perangkat keras, protokol jaringan, dan aplikasi monitoring yang
+            saya gunakan dalam operasional harian.
+          </p>
+        </div>
+
+        <!-- Grid 3 Kategori Keahlian -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Kategori 1: Data Center (DCO) -->
+          <div
+            class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800"
+          >
+            <div class="flex items-center gap-3 mb-6">
+              <div
+                class="p-3 rounded-xl bg-indigo-600/10 text-indigo-600 dark:text-indigo-400"
+              >
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold">Data Center (DCO)</h3>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Rack &amp; Stack Server</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Structured Cabling</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Fiber Optic &amp; UTP</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Hardware Troubleshooting</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >RAID &amp; Storage</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >KVM over IP</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >UPS, PDU &amp; HVAC Check</span
+              >
+            </div>
+          </div>
+
+          <!-- Kategori 2: Networking (NOC) -->
+          <div
+            class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800"
+          >
+            <div class="flex items-center gap-3 mb-6">
+              <div
+                class="p-3 rounded-xl bg-emerald-600/10 text-emerald-600 dark:text-emerald-400"
+              >
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold">Networking (NOC)</h3>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >TCP/IP &amp; Subnetting</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Routing &amp; Switching</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >VLAN &amp; Trunking</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >MikroTik RouterOS</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Cisco IOS Dasar</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >BGP &amp; OSPF Dasar</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >DNS, DHCP &amp; VPN</span
+              >
+            </div>
+          </div>
+
+          <!-- Kategori 3: Monitoring & Sistem Operasi -->
+          <div
+            class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800"
+          >
+            <div class="flex items-center gap-3 mb-6">
+              <div
+                class="p-3 rounded-xl bg-amber-600/10 text-amber-600 dark:text-amber-400"
+              >
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold">Monitoring &amp; OS</h3>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Zabbix</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Grafana</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >PRTG / Cacti</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Linux (Ubuntu/CentOS)</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Windows Server</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Ticketing System</span
+              >
+              <span
+                class="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                >Ping / Traceroute / MTR</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAGIAN KONTAK (HUBUNGI SAYA) -->
+    <section
+      id="contact"
+      class="py-20 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white border-t border-slate-200 dark:border-slate-800 transition-colors duration-300 px-4 sm:px-6 lg:px-8"
+    >
+      <div class="max-w-4xl mx-auto">
+        <!-- Judul Section -->
+        <div class="text-center mb-12">
+          <span
+            class="text-sm font-semibold tracking-wider uppercase text-indigo-600 dark:text-indigo-400"
+          >
+            Mari Terhubung
+          </span>
+          <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Hubungi Saya</h2>
+          <div class="w-16 h-1 bg-indigo-600 mx-auto mt-4 rounded-full"></div>
+          <p class="text-slate-600 dark:text-slate-400 max-w-xl mx-auto mt-4">
+            Terbuka untuk peluang kerja, diskusi seputar infrastruktur Data
+            Center, pengelolaan NOC, maupun proyek jaringan.
+          </p>
+        </div>
+
+        <!-- Grid 2 Kartu Sejajar di Tengah -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Kartu WhatsApp -->
+          <div
+            class="p-6 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between"
+          >
+            <div class="flex items-start gap-4">
+              <div
+                class="p-3 rounded-xl bg-emerald-600/10 text-emerald-600 dark:text-emerald-400 flex-shrink-0"
+              >
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold">WhatsApp</h3>
+                <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">
+                  0813-1727-5175
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <a
+                href="https://wa.me"
+                onclick="window.open('https://wa.me/6281317275175', '_blank')"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 mt-3 px-4 py-2 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-500 rounded-lg transition-colors"
+              >
+                <span>Chat via WhatsApp</span>
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M14 5l7 7m0 0l-7 7m7-7H3"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Kartu Alamat -->
+              <a
+              href="https://maps.app.goo.gl/Ch3L4L3sqfpLfmjk8"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block p-6 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between hover:border-indigo-500 dark:hover:border-indigo-400 hover:shadow-md transition-all cursor-pointer group"
+            >
+              <div class="flex items-start gap-4">
+                <div
+                  class="p-3 rounded-xl bg-indigo-600/10 text-indigo-600 dark:text-indigo-400 flex-shrink-0 group-hover:bg-indigo-600 group-hover:text-white transition-colors"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    ></path>
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
+                    Alamat
+                  </h3>
+                  <p
+                    class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mt-1"
+                  >
+                    Jl. Kemanggisan Pulo RT/RW 004/017 No.28C, Kel. Palmerah, Kec.
+                    Palmerah, Jakarta Barat 11480
+                  </p>
+                </div>
+              </div>
+            </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="py-8 bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 text-center text-sm text-slate-600 dark:text-slate-400 transition-colors duration-300"
+    >
+      <div class="max-w-6xl mx-auto px-4">
+        <p>
+          &copy; 2026
+          <strong class="text-slate-900 dark:text-white">Muhammad.adis</strong>. IT
+          Support DCO &amp; Support NOC.
+        </p>
+      </div>
+    </footer>
+
+    <!-- SCRIPT FORM WHATSAPP (Tambahkan di dalam tag <script> kamu yang sudah ada) -->
+    <script>
+      // 1. Toggle Dark / Light Mode (Desktop & Mobile)
+      document.addEventListener("click", function (e) {
+        const tombolTema = e.target.closest(".btn-tema");
+        if (tombolTema) {
+          document.documentElement.classList.toggle("dark");
+        }
+      });
+
+      // 2. Toggle Menu Mobile (Hamburger)
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener("click", function () {
+          mobileMenu.classList.toggle("hidden");
+        });
+      }
+    </script>
+  </body>
+</html>
